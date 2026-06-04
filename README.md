@@ -2,6 +2,19 @@
 
 Kotlin library for speech recognition using NVIDIA NeMo Conformer CTC model on Android with ONNX Runtime.
 
+> [!IMPORTANT]
+> ### 🚀 Continued in VoxRT
+> Android on-device ASR moved to **[VoxRT](https://github.com/VoxRT)**, where the NeMo Conformer
+> model is served by a custom Rust runtime instead of ONNX Runtime — smaller binary, lower
+> latency, and a matching iOS build:
+>
+> - **Android →** [**voxrt-asr-android**](https://github.com/VoxRT/voxrt-asr-android) —
+>   NEON-accelerated arm64, encrypted FastConformer (32M), ~150 ms latency, no cloud.
+> - **iOS →** [**voxrt-asr-ios**](https://github.com/VoxRT/voxrt-asr-ios) —
+>   the same engine, RTF 0.08–0.10 on iPhone 13 Pro Max.
+>
+> This repository is kept for history. Active work is in VoxRT. 👉
+
 ## Features
 
 - NVIDIA NeMo Conformer CTC Small model (13M parameters)
